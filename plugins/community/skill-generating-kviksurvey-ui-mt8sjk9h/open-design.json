@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "skill-generating-kviksurvey-ui-mt8sjk9h",
+  "title": "Skill: Generating KvikSurvey UI",
+  "version": "0.1.0",
+  "description": "--- name: kviksurvey-design-system description: Apply the KvikSurvey \"Warm Neumorphic Glass & High-Precision Telemetry\" system when generating dashboards, audit interfaces, or marketing UI for KvikSurvey, in light and da",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
